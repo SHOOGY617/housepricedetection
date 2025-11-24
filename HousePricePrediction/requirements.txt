@@ -1,0 +1,6 @@
+pandas
+numpy
+tkinter
+scikit-learn
+
+#just install these for GUI app to work
